@@ -30,4 +30,10 @@ Online: 6,035 records (58.3% conversion). Agent: 3,004 (56.2%). Referral: 961 (5
 ## Dataset 
 - <a href="https://github.com/Tayyar-git/Insurance-Claims-Policyholder-Risk-Analysis-Dashboard-Power-BI-/blob/main/Insurance%20dataset.csv">Dataset</a>
 
+## Tools Used
+- Power BI Desktop
+- Power Query (data cleaning and preparation)
+- DAX (KPI measures)
+- CSV dataset
+
 
