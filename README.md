@@ -53,4 +53,8 @@ Online: 6,035 records (58.3% conversion). Agent: 3,004 (56.2%). Referral: 961 (5
 * Claim frequency is very similar across regions, policy types and age groups (about 0.5 per policyholder), so these do not strongly separate risk.
 * Online is the largest lead source (60%), followed by Agent (30%) and Referral (10%).
 
+## Dashboard Preview
+<a href="https://github.com/Tayyar-git/Insurance-Claims-Policyholder-Risk-Analysis-Dashboard-Power-BI-/blob/main/Insurance%20dashboard.png?raw=true">View Dashboard</a>
+
+
 
