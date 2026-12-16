@@ -6,11 +6,20 @@ An interactive Power BI dashboard that analyzes claims, premiums, and  policyhol
 ![Dashboard](https://github.com/Tayyar-git/Insurance-Claims-Policyholder-Risk-Analysis-Dashboard-Power-BI-/blob/main/Insurance%20dashboard.png?raw=true)
 
 ## Business Questions
-- How many claims were filed, and how severe are they?
-- Do claims differ by region, age group, policy type, or marital status?
-- Is there a relationship between premium amount and claim frequency?
-- What is the average claim adjustment cost per claim?
-- Which lead sources bring in the most customers?
 
-- ## Dataset
-- 
+**1. How many claims were filed, and how are policyholders split by risk severity?**
+4,972 claims. By severity, 70% of policyholders are Low, 20% Medium and 10% High.
+
+**2. Does claim frequency differ by region, age group, policy type or marital status?**
+Only slightly, staying between 0.47 and 0.51 claims per policyholder.
+
+**3. Is there a relationship between premium amount and claim frequency?**
+Yes. Average premium rises from 2,183 with no claims to 2,420 with three claims.
+
+**4. What is the average claim-related premium adjustment per claim?**
+73.97 (367,800 across 4,972 claims).
+
+**5. Which lead sources bring in the most records, and how well do they convert?**
+Online: 6,035 records (58.3% conversion). Agent: 3,004 (56.2%). Referral: 961 (58.6%).
+
+
