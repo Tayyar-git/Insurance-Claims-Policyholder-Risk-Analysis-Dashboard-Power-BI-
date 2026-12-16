@@ -27,6 +27,7 @@ Yes. Average premium rises from 2,183 with no claims to 2,420 with three claims.
 
 Online: 6,035 records (58.3% conversion). Agent: 3,004 (56.2%). Referral: 961 (58.6%).
 
-## Dataset
+## Dataset 
+- <a href="https://github.com/Tayyar-git/Insurance-Claims-Policyholder-Risk-Analysis-Dashboard-Power-BI-/blob/main/Insurance%20dataset.csv">Dataset</a>
 
 
