@@ -45,4 +45,12 @@ Online: 6,035 records (58.3% conversion). Agent: 3,004 (56.2%). Referral: 961 (5
 - **Claims by Region and Severity:** ribbon chart
 - **Slicers:** Policy Type, Region, Source of Lead, Marital Status
 
+  ## Key Insights
+* By risk severity, 70% of policyholders are Low (7,003), 20% Medium (2,038) and 10% High (959).
+* Urban policyholders make up about 49% of records, Suburban 30% and Rural 21%.
+* The average claim-related premium adjustment is about 74 per claim (368K over 4,972 claims).
+* Premium and claim frequency are positively related (correlation about 0.36): policyholders with more claims tend to pay higher premiums.
+* Claim frequency is very similar across regions, policy types and age groups (about 0.5 per policyholder), so these do not strongly separate risk.
+* Online is the largest lead source (60%), followed by Agent (30%) and Referral (10%).
+
 
