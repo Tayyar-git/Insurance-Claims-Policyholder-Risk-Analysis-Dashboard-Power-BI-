@@ -31,10 +31,10 @@ Online: 6,035 records (58.3% conversion). Agent: 3,004 (56.2%). Referral: 961 (5
 - <a href="https://github.com/Tayyar-git/Insurance-Claims-Policyholder-Risk-Analysis-Dashboard-Power-BI-/blob/main/Insurance%20dataset.csv">Dataset</a>
 
 ## Tools Used
- Power BI Desktop
- Power Query (data cleaning and preparation)
- DAX (KPI measures)
- CSV dataset
+ * Power BI Desktop
+ * Power Query (data cleaning and preparation)
+ * DAX (KPI measures)
+ * CSV dataset
 ## Dashboard Features
 - **KPI cards:** Total Claims (4,972), Average Claims per policyholder (0.50),
   Total Claims Adjustment (368K), Average Claim Adjustment (73.97), Record Count (10,000)
