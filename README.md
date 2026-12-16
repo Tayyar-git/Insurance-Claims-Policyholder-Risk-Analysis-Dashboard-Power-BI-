@@ -35,5 +35,14 @@ Online: 6,035 records (58.3% conversion). Agent: 3,004 (56.2%). Referral: 961 (5
 - Power Query (data cleaning and preparation)
 - DAX (KPI measures)
 - CSV dataset
+## Dashboard Features
+- **KPI cards:** Total Claims (4,972), Average Claims per policyholder (0.50),
+  Total Claims Adjustment (368K), Average Claim Adjustment (73.97), Record Count (10,000)
+- **Claims by Severity:** bar chart (Low / Medium / High)
+- **Records by Region:** donut chart
+- **Records by Age Group:** stacked column chart split by severity
+- **Premium vs Claim Frequency:** scatter plot with trend line
+- **Claims by Region and Severity:** ribbon chart
+- **Slicers:** Policy Type, Region, Source of Lead, Marital Status
 
 
