@@ -8,6 +8,7 @@ An interactive Power BI dashboard that analyzes claims, premiums, and  policyhol
 ## Business Questions
 
 **1. How many claims were filed, and how are policyholders split by risk severity?**
+
 4,972 claims. By severity, 70% of policyholders are Low, 20% Medium and 10% High.
 
 **2. Does claim frequency differ by region, age group, policy type or marital status?**
