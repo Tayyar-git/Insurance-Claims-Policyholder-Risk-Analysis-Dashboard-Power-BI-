@@ -57,7 +57,7 @@ Online: 6,035 records (58.3% conversion). Agent: 3,004 (56.2%). Referral: 961 (5
 <a href="https://github.com/Tayyar-git/Insurance-Claims-Policyholder-Risk-Analysis-Dashboard-Power-BI-/blob/main/Insurance%20dashboard.png?raw=true">View Dashboard</a>
 
 ## Conclusion
-Claim frequency is similar across the main customer segments, so segment size explains most differences in claim totals. Policyholders with more claims tend to pay higher premiums. A useful next step would be to add actual claim payment amounts, which would allow loss ratio and profitability analysis.
+The dashboard shows that where policyholders live, how old they are and which policy they hold make little difference to how often they claim. Urban areas stand out in total claims only because more policyholders live there. Claim history matters more for pricing, as premiums are higher for those who have claimed more. For the insurer, the key next question is whether these premiums are enough to cover actual claim costs, which would require claim payment data.
 
 
 
