@@ -1,2 +1,7 @@
-# Insurance-Claims-Policyholder-Risk-Analysis-Dashboard-Power-BI-
-Power BI dashboard analyzing claims, risk severity and premiums for 10,000 insurance policyholders, with insights by region, age and policy type.
+# Insurance Claims & Policyholder Risk Analysis Dashboard 
+
+## Overview
+An interactive Power BI dashboard that analyzes claims, premiums, and
+policyholder characteristics for 10,000 insurance customers. It helps an
+insurer understand where claims come from, how severe they are, and which
+customer segments carry the most risk.
