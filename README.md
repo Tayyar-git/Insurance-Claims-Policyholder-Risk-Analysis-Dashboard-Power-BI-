@@ -56,5 +56,8 @@ Online: 6,035 records (58.3% conversion). Agent: 3,004 (56.2%). Referral: 961 (5
 ## Dashboard Preview
 <a href="https://github.com/Tayyar-git/Insurance-Claims-Policyholder-Risk-Analysis-Dashboard-Power-BI-/blob/main/Insurance%20dashboard.png?raw=true">View Dashboard</a>
 
+## Conclusion
+Claim frequency is similar across the main customer segments, so segment size explains most differences in claim totals. Policyholders with more claims tend to pay higher premiums. A useful next step would be to add actual claim payment amounts, which would allow loss ratio and profitability analysis.
+
 
 
